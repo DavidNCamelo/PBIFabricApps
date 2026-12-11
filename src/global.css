@@ -9,15 +9,16 @@
 @theme static {
   --grid-gap: calc(var(--spacing) * 4);
   --radius-scale: 1;
-  --color-brand:            #0f6cbd;  /* branded surfaces */
-  --color-brand-foreground: #0f6cbd;  /* brand-colored content on standard surfaces */
+  --color-brand:            #137a63;
+  --color-brand-foreground: #137a63;
+  --color-chart-secondary:   #1b6fac;
   --color-hover:            rgba(0, 0, 0, 0.04);  /* row/cell hover surface in DataGrid + visuals */
   --color-emphasis-foreground: #242424;  /* page and visual titles, KPI values */
-  --font-page-title: var(--font-heading);
-  --font-page-subtitle: var(--font-base);
-  --font-visual-title: var(--font-heading);
-  --font-visual-subtitle: var(--font-base);
-  --font-data-label: var(--font-base);
+  --font-page-title: "Inter";
+  --font-page-subtitle: "Inter";
+  --font-visual-title: "Inter";
+  --font-visual-subtitle: "Inter";
+  --font-data-label: "Inter";
   --text-page-title: var(--text-600);
   --text-page-title--font-weight: var(--font-weight-semibold);
   --text-page-subtitle: var(--text-300);
@@ -35,17 +36,17 @@
 @theme {
   /* Color tokens — light theme
      Usage: bg-*, text-*, border-* (e.g. bg-brand text-on-brand). */
-  --color-background: #ffffff;                                       /* page background */
-  --color-foreground: #242424;                                       /* default text */
+  --color-background: #f3f7f5;
+  --color-foreground: #18322b;
 
   --color-card: #ffffff;                                             /* card and elevated surfaces */
 
   --color-on-brand: #ffffff;                                         /* text/icons on brand surfaces */
 
-  --color-muted: #f0f0f0;                                            /* subtle backgrounds */
-  --color-muted-foreground: #616161;                                 /* subdued text */
+  --color-muted: #edf3ef;
+  --color-muted-foreground: #5d756c;
 
-  --color-accent: #f5f5f5;                                           /* accent highlights */
+  --color-accent: #edf5f1;
 
   --color-destructive: #b10e1c;                                      /* errors & destructive actions */
   --color-destructive-foreground: #ffffff;
@@ -53,8 +54,8 @@
   --color-success: #0e700e;                                          /* success surfaces */
   --color-success-foreground: #ffffff;
 
-  --color-border: #e0e0e0;                                           /* default border */
-  --color-ring: #0f6cbd;                                             /* focus rings */
+  --color-border: #d4e1da;
+  --color-ring: #137a63;
 
   --shadow-container-2:  var(--shadow-xs);
   --shadow-container-4:  var(--shadow-sm);
@@ -113,14 +114,10 @@
 
   /* Font Families
      Usage: font-* (e.g. font-heading, font-base) */
-  --font-heading: 'Segoe UI', 'Segoe UI Web (West European)',       /* headings, titles, display text */
-    -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', sans-serif;
-  --font-base: 'Segoe UI', 'Segoe UI Web (West European)',          /* body text, labels, UI controls */
-    -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', sans-serif;
+  --font-heading: 'Newsreader', Georgia, serif;
+  --font-base: 'Manrope', 'Segoe UI', sans-serif;
   --font-monospace: Consolas, 'Courier New', Courier, monospace;     /* code, pre-formatted text */
-  --font-numeric: Bahnschrift, 'Segoe UI',                          /* KPI values, numeric displays */
-    'Segoe UI Web (West European)', -apple-system, BlinkMacSystemFont, Roboto,
-    'Helvetica Neue', sans-serif;
+  --font-numeric: "Inter" /* KPI values, numeric displays */;
 
   /* Icon Sizes — 100-based scale
      Usage: icon-size-* custom utility (e.g. icon-size-200) */
@@ -141,17 +138,17 @@
 @layer base {
   .dark {
     /* Color tokens — dark theme */
-    --color-background: #292929;
-    --color-foreground: #ffffff;
+    --color-background: #10211c;
+    --color-foreground: #edf7f2;
 
-    --color-card: #292929;
+    --color-card: #183028;
 
     --color-on-brand: #ffffff;
 
-    --color-muted: #141414;
-    --color-muted-foreground: #adadad;
+    --color-muted: #0d1a16;
+    --color-muted-foreground: #a6bbb2;
 
-    --color-accent: #3d3d3d;
+    --color-accent: #1d3a31;
 
     --color-destructive: #dc626d;
     --color-destructive-foreground: #ffffff;
@@ -159,13 +156,14 @@
     --color-success: #54b054;
     --color-success-foreground: #ffffff;
 
-    --color-border: #525252;
-    --color-ring: #479ef5;
+    --color-border: #315044;
+    --color-ring: #72cdb3;
 
-    --color-brand:            #115ea3;
-    --color-brand-foreground: #479ef5;
+    --color-brand:            #72cdb3;
+    --color-brand-foreground: #72cdb3;
+    --color-chart-secondary:   #79b8e4;
     --color-hover:            rgba(255, 255, 255, 0.09);
-    --color-emphasis-foreground: #ffffff;
+    --color-emphasis-foreground: #edf7f2;
   }
 }
 
