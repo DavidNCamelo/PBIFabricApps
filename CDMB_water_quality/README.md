@@ -1,4 +1,31 @@
 
+# CDMB Water Quality Monitoring
+
+This project is an interactive web application for exploring water-quality monitoring data published by the **Corporación Autónoma Regional para la Defensa de la Meseta Bucaramanga (CDMB)**.
+
+## Data import
+
+The application retrieves up to 5,000 records from the Colombian open-data portal, datos.gov.co, through the Socrata resource `9fpa-27t2`:
+
+- `https://www.datos.gov.co/resource/9fpa-27t2.json?$select=*%2C%3Aid&$limit=5000`
+- Data is loaded directly in the browser when the app starts and is not stored in an app-owned database.
+- Each record is normalized into a common structure and numeric values are parsed, while missing or sentinel values such as `999` and `-999` are treated as null.
+- Geographic coordinates in Norte/Este format are converted to latitude and longitude for display on the map.
+
+The data covers monitoring information for 2024–2025, including source and monitoring code, sample date, water matrix, geographic position, field measurements, microbiological indicators, organic load, nutrients, metals, and pesticides.
+
+## Application characteristics
+
+- Filter monitoring records by year, water source, and sample.
+- Compare an average value across the top water sources.
+- Review the first 200 filtered records in an interactive data grid.
+- Locate samples on an interactive OpenStreetMap-based map with zoom and drag controls.
+- Select from field, microbiology, organic-load, nutrient, metal, and pesticide parameters.
+- Switch between light and dark themes.
+- Keep the selected context synchronized across the chart, grid, filters, and map.
+
+The remaining sections describe the Fabric Apps analytics template and the setup workflow preserved for this project.
+
 # Fabric Apps - Analytics Template
 
 > **⚠️ This repository is under active development.** Features and instructions may change.
